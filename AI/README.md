@@ -34,6 +34,7 @@
 - [`hatch-pet`](skills/hatch-pet/SKILL.md)：创建、修复、校验并打包符合 Codex 规范的动画宠物。
 - [`open-source-readme`](skills/open-source-readme/SKILL.md)：基于仓库证据设计、改写或审查开源项目 README。
 - [`simplify-coding`](skills/simplify-coding/SKILL.md)：在实现、修复、重构和审查代码时控制关键假设、方案复杂度、改动范围与验证强度。
+- [`git-contribution-stats`](skills/git-contribution-stats/SKILL.md)：按开发者统计年度或指定日期范围的 Git 提交、行数与文件变更，并校验汇总口径。
 
 ## 可运行检查
 

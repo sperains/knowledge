@@ -1,0 +1,3 @@
+interface:
+  display_name: "Git 贡献统计"
+  short_description: "按开发者汇总 Git 年度或指定日期范围的提交、行数与文件变更"

@@ -22,6 +22,7 @@
 - [[Guides/WSL/WSL环境备份与迁移-技术博客|WSL 环境备份与迁移技术博客]]：适合分享的通用文章，使用示例名称和路径说明完整迁移流程。
 
 - [[Guides/WSL/Caddy多实例监控与WSL本机网络访问|Caddy 多实例监控与 WSL 本机网络访问]]：管理端口复用排查、按 PID 采集、服务运维及回环与防火墙边界。
+- [[Guides/Docker/Windows家庭相册与影视库部署手册|Windows 家庭相册与影视库部署手册]]：Docker Desktop + WSL2 部署 Immich 与 Jellyfin、手机访问、NVIDIA 转码及备份恢复；待实机验收。
 
 ## 项目知识地图
 
